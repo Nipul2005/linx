@@ -2,7 +2,7 @@ import Linkbtn from "../components/LinkBtn";
 
 function LandingPage() {
   return (
-    <div className="w-full h-full border flex justify-center items-center relative">
+    <div className="w-full h-full flex justify-center items-center relative">
       <h1 className="absolute text-[27rem] text-secondary/15 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 lg:tracking-[9rem] md:block hidden text-center w-full">
         Linx
       </h1>
