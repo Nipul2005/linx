@@ -1,4 +1,4 @@
-import Linkbtn from "../components/LinkBtn";
+import Linkbtn from "../components/Linkbtn.jsx";
 
 function LandingPage() {
   return (
