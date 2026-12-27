@@ -1,11 +1,14 @@
 @import "tailwindcss";
 
+* {
+  font-family: "jost";
+}
 
 @theme {
-  --color-primary:#D73240;
-  --color-secondary:#DB4552;
-  --color-btn-hover:#FFE1D1;
-  --color-bg-white:#FEF9F1;
-  --color-t-black:#1D1D2F;
-  --color-para:#5b5c6e
+  --color-primary: #d73240;
+  --color-secondary: #db4552;
+  --color-btn-hover: #ffe1d1;
+  --color-bg-white: #fef9f1;
+  --color-t-black: #1d1d2f;
+  --color-para: #5b5c6e;
 }
