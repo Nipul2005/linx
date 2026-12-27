@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+
+@theme {
+  --color-primary:#D73240;
+  --color-secondary:#DB4552;
+  --color-btn-hover:#FFE1D1;
+  --color-bg-white:#FEF9F1;
+  --color-t-black:#1D1D2F;
+  --color-para:#5b5c6e
+}
