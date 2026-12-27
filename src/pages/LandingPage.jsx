@@ -15,7 +15,7 @@ function LandingPage() {
           Share the moments worth keeping.
         </h2>
         <p className="text-para mt-5 lg:w-3/6 text-center ">
-          LInx is where you post your photos, cheer on your friends and follow
+          Linx is where you post your photos, cheer on your friends and follow
           the people who make your day.
         </p>
 
