@@ -44,16 +44,16 @@ const Signup = () => {
   };
 
   const inputClass =
-    "w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-[#D73240] focus:ring-2 focus:ring-[#D73240]/10 transition";
+    "w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition";
 
   return (
     <div className="min-h-screen bg-[#FAF9F8] flex items-center justify-center p-5">
-      <div className="w-full max-w-6xl min-h-[700px] grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-xl shadow-black/5">
+      <div className="w-full max-w-6xl min-h-175 grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-xl shadow-black/5">
         {/* Branding Section */}
-        <div className="relative bg-[#D73240] text-white p-10 md:p-14 flex flex-col justify-between overflow-hidden">
-          <h1 className="text-3xl font-black tracking-tight">
+        <div className="relative bg-primary text-white p-10 md:p-14 flex flex-col justify-between overflow-hidden">
+          <Link to={"/"} className="text-3xl font-black tracking-tight">
             LINX<span className="text-white/60">.</span>
-          </h1>
+          </Link>
 
           <div className="relative z-10">
             <span className="text-xs tracking-[0.3em] font-bold text-white/70 uppercase">
@@ -86,7 +86,7 @@ const Signup = () => {
         <div className="flex items-center justify-center p-7 sm:p-12 md:p-14">
           <div className="w-full max-w-md">
             <div className="mb-7">
-              <p className="text-[#D73240] text-sm font-bold tracking-widest uppercase">
+              <p className="text-primary text-sm font-bold tracking-widest uppercase">
                 Get started
               </p>
 
@@ -214,7 +214,7 @@ const Signup = () => {
               {/* Submit */}
               <button
                 type="submit"
-                className="w-full py-3.5 bg-[#D73240] text-white font-bold rounded-full hover:bg-[#bd2835] transition duration-300"
+                className="w-full py-3.5 bg-primary text-white font-bold rounded-full hover:bg-[#bd2835] transition duration-300"
               >
                 Create account →
               </button>
@@ -224,7 +224,7 @@ const Signup = () => {
               Already have an account?{" "}
               <Link
                 to="/login"
-                className="font-bold text-[#D73240] hover:underline"
+                className="font-bold text-primary hover:underline"
               >
                 Log in
               </Link>

@@ -23,12 +23,12 @@ const Login = () => {
 
   return (
     <div className="min-h-screen bg-[#FAF9F8] flex items-center justify-center p-5">
-      <div className="w-full max-w-6xl min-h-[650px] grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-xl shadow-black/5">
+      <div className="w-full max-w-6xl min-h-162.5 grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-xl shadow-black/5">
         {/* Left Branding Section */}
         <div className="relative bg-primary text-white p-10 md:p-14 flex flex-col justify-between overflow-hidden">
-          <h1 className="text-3xl font-black tracking-tight">
+          <Link to={"/"} className="text-3xl font-black tracking-tight">
             LINX<span className="text-white/60">.</span>
-          </h1>
+          </Link>
 
           <div className="relative z-10">
             <span className="text-xs tracking-[0.3em] font-bold text-white/70 uppercase">
