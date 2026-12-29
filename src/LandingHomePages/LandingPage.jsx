@@ -6,7 +6,7 @@ function LandingPage() {
       {/* Background typography */}
       <h1
         className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2
-    text-[25vw] font-black tracking-tighter text-secondary/4.5
+    text-[25vw] font-black tracking-tighter text-secondary/12
     whitespace-nowrap select-none hidden md:block"
       >
         LINX
